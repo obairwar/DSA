@@ -45,7 +45,7 @@ int main(){
 
 
 -------------L--GCD-----------------
-*/
+
 int main(){
     int a,b;
     cin>>a>>b;
@@ -69,6 +69,27 @@ int main(){
     cout<<g<<endl;
 
 }
+    */
 
 // Homework ->
 //        euclidean gcd algorithms ( O(logmin(a,b)))
+// solution : 
+ int main(){
+    int a,b;
+    cin>>a>>b;
+    
+    while(a){
+        
+        // a-> b % a;
+        // b->a
+    
+        int temp=a;
+        a=b%a;
+        b= temp;
+    }
+    cout<<b<<endl;
+
+ } 
+
+ //pre-defined function 
+  //  __gcd(a,b)
