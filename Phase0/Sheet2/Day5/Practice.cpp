@@ -221,7 +221,7 @@ int main(){
 
 
 
-
+-------------L--GCD
 #include<bits/stdc++.h>
 using namespace std;
 int main(){
@@ -235,5 +235,82 @@ int main(){
 
 }
 
+
+
+
+-------M. Lucky Numbers
+
+#include<bits/stdc++.h>
+using namespace std;
+int main(){
+    int a,b;
+    cin>>a>>b;
+    
+     bool isPresent=false;
+
+    for(int i=a;i<=b;i++){
+        int num=i;
+        bool isLucky=true;
+        while(num){
+            int remainder=num%10;
+            if(remainder != 4 && remainder !=7){
+                isLucky=false;
+                break;
+                
+            }
+            num/=10;
+        }
+        if(isLucky){
+            isPresent=true;
+            cout<<i<<" ";
+        }
+
+    }
+    if(!isPresent){
+        cout<<-1<<endl;
+    }
+}
+
+
+
+ ----------N-Numbers Histogram
+#include<bits/stdc++.h>
+using namespace std;
+int main(){
+    char ch;
+    int n;
+    cin>>ch>>n;
+
+    for(int i=0;i<n;i++){
+        int num;
+        cin>>num;
+
+        for(int i=0;i<num;i++){
+            cout<<ch;
+        }
+        cout<<endl;
+    }
+}
+
+
+
+#include<bits/stdc++.h>
+using namespace std;
+int main(){
+    int n;
+    cin>>n;
+    for(int i=0;i<n;i++){
+        int num;
+        cin>>num;
+        int dupNum=num;
+        
+        while(dupNum){
+            int rem= dupNum %10;
+            cout<<rem<<" ";
+            dupNum/=10;
+        }
+        cout<<endl;
+    }
+}
 
 */

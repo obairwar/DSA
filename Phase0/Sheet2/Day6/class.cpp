@@ -51,3 +51,6 @@ HOMEWORK: given n numbers and index as input /; if index==1 , print the position
 of first occurance of the maximum value, index==2, second occurence of the maximum value, 
 index==3 , 3rd occcurence of the maximum value
 */
+
+
+
