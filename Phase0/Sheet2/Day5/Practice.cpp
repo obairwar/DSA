@@ -237,8 +237,9 @@ int main(){
 
 
 
-
+----------------------------------------------------------
 -------M. Lucky Numbers
+worst case operations-=> 5 '8 10^5(brutforce approach)
 
 #include<bits/stdc++.h>
 using namespace std;
@@ -272,7 +273,7 @@ int main(){
 }
 
 
-
+--------------------------------------------------------------------
  ----------N-Numbers Histogram
 #include<bits/stdc++.h>
 using namespace std;
