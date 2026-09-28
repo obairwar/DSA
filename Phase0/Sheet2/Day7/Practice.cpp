@@ -43,7 +43,7 @@ int main(){
     int n;
     cin>>n;
     
-    for(int i=0;i<n;i++){
+    for(int i=0;i<=n;i++){
         long long num;
         cin>>num;
         if(num==0){
@@ -72,9 +72,11 @@ int main(){
      int n,m;
      cin>>n>>m;
      int sum=0;
-    if(n <=0 || m<=0) return 0;
+     if(n>m) swap(n,m);
+    if(n <=0 ) return 0;
     
-    for(int i= min(n,m);i<=max(n,m); i++){
+    
+    for(int i= n;i<=m; i++){
         cout<<i<<" ";
         sum+=i;
     }
@@ -92,12 +94,12 @@ int main(){
     for(int i=0;i<n;i++){
         int p,q;
         cin>>p>>q;
-        int maxNum= max(p,q);
-        int minNum=min(p,q);
-        if(minNum%2!=0) minNum+=1;
+        if(p>0)swap(p,q);
+
+        if(p %2!=0) p+=1;
         int sum=0;
 
-        for(int i=minNum+1;i<maxNum;i+=2){
+        for(int i=minNum+1;i<q;i+=2){
             sum+=i;
         }
         cout<<sum<<endl;
