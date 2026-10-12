@@ -184,7 +184,7 @@ int main(){
 
 Homework: 
 if n=3 , need to print 3 concentric rectangle
-
+for refernce : screenshot : concRect-HW.png
 
 
 */
