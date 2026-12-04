@@ -127,7 +127,14 @@ int main(){
     cout<<endl;
 }
 
+/*
+frequency array limitations: 
+- values of Array <= 10^7
+then we have use
+        -Map/ Hashmap
+        -Coordinate Compression
 
+*/
 
 
 
