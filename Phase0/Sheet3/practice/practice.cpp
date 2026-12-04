@@ -68,6 +68,37 @@ int main(){
 
 
 */
+/*
+L. Max Subarray
+*/
+
+// int main(){
+
+//     int n;
+//     cin>>n;
+//     int arr[n];
+
+//     for(int i=0;i<n;i++){
+//         cin>>arr[i];
+//     }
+
+//     for(int i=0;i<n;i++){}
+
+// }
 
 
 
+
+int main(){
+    int n;
+    cin>>n;
+
+    for(int i=0;i<n;i++){
+        long long num;
+        cin>>num;
+
+        if(num%33==0) cout<<"YES"<<endl;
+        else cout<<"NO"<<endl;
+    }
+
+}
