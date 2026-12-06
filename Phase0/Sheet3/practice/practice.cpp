@@ -89,7 +89,7 @@ L. Max Subarray
 
 
 
-int main(){
+void kelvinAndCombinnationLock(){
     int n;
     cin>>n;
 
@@ -101,4 +101,224 @@ int main(){
         else cout<<"NO"<<endl;
     }
 
+}
+
+void letterHome() {
+    int n;
+    cin >> n;
+
+    for (int i = 0; i < n; i++) {
+        int num, st;
+        cin >> num >> st;
+        int arr[num];
+
+        for (int j = 0; j < num; j++) {
+            cin >> arr[j];
+        }
+
+        int distance = 0;
+
+        if (st <= arr[0]) {
+            distance = arr[num - 1] - st;
+        } else if (st >= arr[num - 1]) {
+            distance = st - arr[0];
+        } else {
+            int rtDistance = arr[num - 1] - st;
+            int ltDistance = st - arr[0];
+
+            if (rtDistance <= ltDistance) {
+                distance = (rtDistance * 2) + ltDistance;
+            } else {
+                distance = (ltDistance * 2) + rtDistance;
+            }
+        }
+
+        cout << distance << "\n";
+    }
+
+}
+
+
+// #back on sheet 
+ //J : Sum Digits
+void J(){
+    int n;
+    cin>>n;
+
+    string st;
+    cin>>st;
+    
+    int sum=0;
+    for(int i=0;i<n;i++){
+        sum=sum + (st[i]-'0');
+    }
+    cout<<sum<<"\n";
+}
+
+
+
+//M. Replace MinMax
+
+void ReplaceMinMax(){
+    int n;
+    cin>>n;
+    int arr[n];
+
+    for(int i=0;i<n;i++){
+        cin>>arr[i];
+    }
+
+    int minIdx=-1,maxIdx=-1;
+    int minNum=INT_MAX;
+    int maxNum=INT_MIN;
+
+    for(int j=0;j<n;j++){
+        if(arr[j]<minNum) {
+            minNum=arr[j];
+            minIdx=j;
+        }
+        if(arr[j]>maxNum){
+            maxNum=arr[j];
+            maxIdx=j;
+        }
+        
+    }
+    
+    swap(arr[minIdx],arr[maxIdx]);
+    for(auto& x:arr) cout<<x<<" ";
+}
+
+
+
+
+//N. Check Code
+int checkCode(){
+    int n,m;
+    cin>>n>>m;
+    string str;
+    cin>>str;
+
+    bool flag=true;
+    if(str.size()> n+m+1){
+        cout<<"No"<<endl;
+        return 0;
+    }
+    string output=" ";
+    for(int i=0;i<str.size();i++){
+        if(str[n]!='-'){
+            flag = false;
+            break;
+        }
+        if(i==n) continue;
+        int num= str[i]-'0';
+        if(!(num>=0 && num<=9)){
+            flag=false;
+            break;
+        }
+    }
+    cout<<(flag?"Yes":"No")<<endl;
+    return 0;
+}
+
+
+
+
+
+int fibo(){
+    int n;
+    cin>>n;
+
+     if(n==1){
+        cout<<0<<endl;
+        return 0;
+    }
+
+    long long fibo1=0, fibo2=1;   
+    long long fiboN=fibo1+fibo2;
+    for(int i=3;i<=n;i++){
+        fiboN= fibo1+fibo2;
+        fibo1= fibo2;
+        fibo2=fiboN;
+    }
+    cout<<fiboN<<endl;
+    return 0;
+}
+
+
+//P	- Minimize Number
+void minimizeNumber(){
+    int n;
+    cin>>n;
+    int arr[n];
+
+    for(int i=0;i<n;i++){
+        cin>>arr[i];
+    }
+
+    bool flag=true;
+    int count=0;
+
+    while(flag){
+
+        for(int i=0;i<n;i++){
+            if(arr[i]%2 !=0){
+                flag=false;
+                break;
+            }
+        }
+        if(flag){
+            count++;
+            for(int i=0;i<n;i++) arr[i]/=2;
+        }
+    }
+
+    cout<<count<<"\n";
+    
+
+}
+
+
+
+//V. Frequency Array
+void frequencyArray(){
+    int n,m;
+    cin>>n>>m;
+
+    int arr[n];
+    int freq[m+1]={0};
+    for(int i=0;i<n;i++){
+        cin>>arr[i];
+        freq[arr[i]]++;
+    }
+
+    for(int i=1;i<=m;i++) cout<<freq[i]<<endl;
+}
+
+
+
+
+#include<bits/stdc++.h>
+using namespace std;
+//T - Matrix
+void Matrix(){
+    int n;
+    cin>>n;
+    int arr[n][n];
+    int diag1=0,diag2=0;
+    for(int i=0;i<n;i++){
+        for(int j=0;j<n;j++){
+            cin>>arr[i][j];
+
+            if(i-j==0){
+                diag1=diag1+arr[i][j];
+            }
+            
+
+            if(i+j==n-1){
+                diag2=diag2+arr[i][j];
+            }
+        }
+    }
+    cout<<abs(diag1 -diag2)<<"\n";
+    
 }
