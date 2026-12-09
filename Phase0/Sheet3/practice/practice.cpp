@@ -297,8 +297,7 @@ void frequencyArray(){
 
 
 
-#include<bits/stdc++.h>
-using namespace std;
+
 //T - Matrix
 void Matrix(){
     int n;
@@ -321,4 +320,30 @@ void Matrix(){
     }
     cout<<abs(diag1 -diag2)<<"\n";
     
+}
+
+
+//  Y. Range sum query
+#include<bits/stdc++.h>
+using namespace std;
+int main(){
+    int n,q;
+    cin>>n>>q;
+    long long sum[n+1]={0};
+
+    for(int i=1;i<n+1;i++){
+        int num;
+        cin>>num;
+        sum[i]=sum[i-1]+ num;
+
+    } 
+    //for(int j=0;j<n+1;j++) cout<<sum[j]<<" ";
+
+    while(q--){
+        int l,r;
+        cin>>l>>r;
+        
+        long long result= sum[r]-sum[l-1];
+        cout<<result<<endl;
+    }
 }
