@@ -324,9 +324,8 @@ void Matrix(){
 
 
 //  Y. Range sum query
-#include<bits/stdc++.h>
-using namespace std;
-int main(){
+
+void prefixSum(){
     int n,q;
     cin>>n>>q;
     long long sum[n+1]={0};
@@ -347,3 +346,61 @@ int main(){
         cout<<result<<endl;
     }
 }
+
+
+
+// W. Mirror Array
+
+void MirrorArray(){
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+
+
+    int n,m;
+    cin>>n>>m;
+    int arr[n][m];
+
+    for(int i=0;i<n;i++){
+        for(int j=0;j<m;j++){
+            cin>>arr[i][j];
+        }
+    }
+
+    for(int i=0;i<n;i++){
+        for(int j=m-1;j>=0;j--){
+            cout<<arr[i][j]<<" ";
+        }
+        cout<<"\n";
+    }
+}
+
+#include<bits/stdc++.h>
+using namespace std;
+int main(){
+    ios_base::sync_with_stdio(false);
+    cin.tie(NULL);
+
+    int n,m;
+    cin>>n>>m;
+    int arr[n][m];
+
+    for(int i=0;i<n;i++){
+        for(int j=0;j<m;j++){
+            cin>>arr[i][j];
+        }
+    }
+    int l,p;
+    cin>>l>>p;
+
+
+    for(int i=l-2;i<l+1;i++){
+        for(int j=p-2;j<p+1;j++){
+            if()
+            cout<<arr[i][j]<<" ";
+        }
+        cout<<endl;
+    }
+
+
+}
+
